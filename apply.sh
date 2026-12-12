@@ -55,9 +55,4 @@ create_symlink "$SOURCE_DIR/uv" "$HOME/.config/uv"
 create_symlink "$SOURCE_DIR/helix" "$HOME/.config/helix"
 create_symlink "$SOURCE_DIR/yazi" "$HOME/.config/yazi"
 
-# 4. 位于 ~/.config/opencode 目录的配置（逐个文件链接）
-mkdir -p "$HOME/.config/opencode"
-create_symlink "$SOURCE_DIR/opencode/opencode.jsonc" "$HOME/.config/opencode/opencode.jsonc"
-create_symlink "$SOURCE_DIR/opencode/tui.jsonc" "$HOME/.config/opencode/tui.jsonc"
-
 echo "Deployment completed successfully!"

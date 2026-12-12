@@ -13,7 +13,6 @@
 | `dotfiles/uv/uv.toml`    | `~/.config/uv/uv.toml`    | [uv](https://docs.astral.sh/uv/) | Python 包管理器，清华 PyPI 镜像                          |
 | `dotfiles/helix/`        | `~/.config/helix/`        | [Helix](https://helix-editor.com)| 编辑器配置（Catppuccin Mocha 主题）                       |
 | `dotfiles/yazi/`         | `~/.config/yazi/`         | [Yazi](https://yazi-rs.github.io)| 终端文件管理器主题（Catppuccin Mocha 风格）              |
-| `dotfiles/opencode/`     | `~/.config/opencode/`     | [OpenCode](https://opencode.ai)  | AI 编码助手配置                                          |
 
 ## 脚本用法
 
