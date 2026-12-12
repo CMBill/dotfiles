@@ -26,6 +26,8 @@ autoload -Uz _zinit
 (( ${+_comps} )) && _comps[zinit]=_zinit
 ### End of Zinit's installer chunk
 
+. "$HOME/.cargo/env"
+
 # 绑定键盘上的特殊按键如End，可以命令行里按cat回车，再按下对应的按键即可查看
 bindkey  "^[[H"   beginning-of-line
 bindkey  "^[[F"   end-of-line
@@ -54,7 +56,16 @@ alias grep='grep --color=auto'
 alias bat='batcat'
 
 # fnm
-eval "$(fnm env --use-on-cd --shell zsh)"
+# eval "$(fnm env --use-on-cd --shell zsh)"
 
 # zoxide
 eval "$(zoxide init zsh)"
+
+# pnpm
+export PNPM_HOME='/home/bill/.local/share/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+
